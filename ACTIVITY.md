@@ -11,6 +11,18 @@ Conventions:
 
 ## 📅 Daily Activity Logs
 
+### 📌 2026-10-04
+
+#### 1. Add `.gitignore` and initialize `ACTIVITY.md` release tracking log (`43ac4b1`)
+
+* **Context & Objective**: Standardize repository hygiene and establish the daily activity and release tracking log for the UAT desktop release channel.
+* **Changes**:
+  - `.gitignore`: Added exclusions for OS metadata (`.DS_Store`, `Thumbs.db`), temporary files (`*.tmp`, `*.bak`, `*.swp`), and editor directories (`.vscode/`, `.idea/`).
+  - `ACTIVITY.md`: Created initial activity log documenting UAT release channel initialization (`v0.1.0`).
+* **Verification**:
+  - Diff verified (`2 files changed, 33 insertions(+)`).
+* **Status**: ✅ Complete
+
 ### 📌 2026-07-08
 
 #### 1. Initialize Coffee POS Desktop UAT Release Channel (`README.md`)
